@@ -36,7 +36,7 @@ python main.py
 `main.py` prints the rule-of-thumb checks, writes the grid plan as SVG, then
 shows the model. `shed.report()` (`SteelPortalShed.report` in
 `steel_shed/__init__.py`) adds a ULS / SLS screening of one typical frame; it
-needs `pip install "cadbuildr-analysis[opensees]"` (OpenSeesPy is free for
+needs `pip install "cadbuildr-analysis[opensees] @ git+https://github.com/cadbuildr/cadbuildr-analysis@v0.1.0"` (OpenSeesPy is free for
 research, education and internal use; check its licence before shipping it in
 a product). Change the span, bays, eaves height or pitch in `main.py` and the
 frames resize.
@@ -68,8 +68,8 @@ The blocks come from `cadbuildr.architecture.sheds`: `PortalGeometry`,
 
 ## Built with
 
-[`cadbuildr-architecture`](https://pypi.org/project/cadbuildr-architecture/) (portal-frame blocks, steel sections),
-[`cadbuildr-analysis`](https://pypi.org/project/cadbuildr-analysis/) (frame screening) and
-[`cadbuildr-foundation`](https://pypi.org/project/cadbuildr-foundation/).
+[`cadbuildr-architecture`](https://github.com/cadbuildr/cadbuildr-architecture) (portal-frame blocks, steel sections),
+[`cadbuildr-analysis`](https://github.com/cadbuildr/cadbuildr-analysis) (frame screening) and
+[`cadbuildr-foundation`](https://github.com/cadbuildr/foundation).
 
 MIT licensed.

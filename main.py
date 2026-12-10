@@ -13,9 +13,11 @@ finished.
 - A 4 x 4.5 m roller shutter (75 mm slats, guides, hood) in the south
   gable and a personnel door set in side B.
 
-``check()`` screens the SteelConstruction.info rules of thumb;
-``report()`` is the metal ULS / SLS screening of one frame (needs
-``cadbuildr-analysis[opensees]``). Writes the grid plan as SVG.
+The shed is composed in ``steel_shed/`` from the reusable blocks in
+``cadbuildr.architecture.sheds``. ``check()`` screens the
+SteelConstruction.info rules of thumb; ``report()`` is the metal ULS / SLS
+screening of one frame (needs ``cadbuildr-analysis[opensees]``). Writes
+the grid plan as SVG.
 
 Run it with Play in CADbuildr Prototype, or ``python main.py``.
 """
@@ -24,20 +26,14 @@ import tempfile
 from pathlib import Path
 
 from cadbuildr.foundation import show
-from cadbuildr.architecture.sheds import SteelShed
+from steel_shed import SteelPortalShed
 
-shed = SteelShed(
+shed = SteelPortalShed(
     span=18000,
     bays=4,
     bay=6000,
     eaves=6000,
     pitch=6,
-    foundation=True,
-    connections=True,
-    bracing=True,
-    cladding=True,
-    doors=True,
-    skylights=True,
     cutaway_bays=1,
 )
 

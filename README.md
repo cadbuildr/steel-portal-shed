@@ -34,15 +34,41 @@ python main.py
 ```
 
 `main.py` prints the rule-of-thumb checks, writes the grid plan as SVG, then
-shows the model. `shed.report()` adds a ULS / SLS screening of one frame; it
+shows the model. `shed.report()` (`SteelPortalShed.report` in
+`steel_shed/__init__.py`) adds a ULS / SLS screening of one typical frame; it
 needs `pip install "cadbuildr-analysis[opensees]"` (OpenSeesPy is free for
 research, education and internal use; check its licence before shipping it in
-a product). Change the span,
-bays, eaves height or pitch and the frames resize.
+a product). Change the span, bays, eaves height or pitch in `main.py` and the
+frames resize.
+
+## How it's built
+
+The shed lives in this repo; the library only supplies parts that any steel
+building could reuse.
+
+- `main.py` sets the size (span, bays, bay, eaves, pitch, cut-away bays) and
+  runs the checks and the plan.
+- `steel_shed/__init__.py`: `SteelPortalShed` places a portal frame on every
+  grid line, then the purlins and side rails, and holds `check()`,
+  `report()` and `plan_svg()`.
+- `steel_shed/structure.py`: slab and pads with holding-down bolts, haunches
+  and end plates on every frame, flybraces on the interior frames, and
+  cross-bracing in the two end bays.
+- `steel_shed/envelope.py`: where the roller shutter and personnel door go,
+  the wall, gable and roof sheets with side B open over the first bay,
+  rooflights, ridge cap, gutters and downpipes.
+
+The blocks come from `cadbuildr.architecture.sheds`: `PortalGeometry`,
+`place_portal_frame`, `place_purlins`, `place_side_rails`,
+`place_frame_connections`, `place_flybraces`, `place_roof_bracing`,
+`place_wall_bracing`, `SlabAndPads`, `AnchorBolts`, `clad_wall`, `clad_gable`,
+`clad_roof_slope`, `place_rooflight`, `place_ridge_cap`, `place_gutter`,
+`place_roller_shutter`, `place_personnel_door`, `portal_rules_of_thumb` and
+`grid_plan_svg`.
 
 ## Built with
 
-[`cadbuildr-architecture`](https://pypi.org/project/cadbuildr-architecture/) (sheds, steel sections),
+[`cadbuildr-architecture`](https://pypi.org/project/cadbuildr-architecture/) (portal-frame blocks, steel sections),
 [`cadbuildr-analysis`](https://pypi.org/project/cadbuildr-analysis/) (frame screening) and
 [`cadbuildr-foundation`](https://pypi.org/project/cadbuildr-foundation/).
 

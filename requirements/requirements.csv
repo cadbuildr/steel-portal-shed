@@ -1,0 +1,11 @@
+id,statement,rationale,parent,method,category
+SPS-001,"The shed shall enclose a clear floor of 18 m span by 24 m length with 6 m to the eaves.",Top-level need: a light-industrial shed for vehicles and storage.,,inspection,functional
+SPS-002,The portal span shall be between 15 m and 50 m.,SteelConstruction.info rule of thumb for economic portal frames; shed.check() screens it.,SPS-001,test,constraint
+SPS-003,The roof pitch shall be between 5 and 10 degrees.,"Steeper costs steel, flatter loses drainage and portal action; the shed uses 6 degrees. shed.check().",SPS-001,test,constraint
+SPS-004,The frames shall be spaced between 6 m and 8 m.,SteelConstruction.info: purlins and rails span economically in that range. shed.check().,SPS-001,test,constraint
+SPS-005,The span to eaves height ratio shall be between 2 and 5.,SteelConstruction.info portal proportions; 18 / 6 = 3. shed.check().,SPS-001,test,constraint
+SPS-006,The purlins shall be spaced at no more than 1800 mm.,Metsec / SCI span tables for the purlin section and Falk 1000/32 sheeting. shed.check().,SPS-001,test,constraint
+SPS-007,The span shall not exceed 5 times the column height.,Limit for a first-order plastic analysis of the frame to remain valid (SteelConstruction.info). shed.check().,SPS-001,analysis,safety
+SPS-008,Both end bays shall be cross-braced in the roof and in both side walls.,Gives the building its longitudinal stability against wind on the gables.,SPS-001,inspection,safety
+SPS-009,The south gable shall have a vehicle opening of at least 4.0 m wide by 4.5 m high closed by a roller shutter.,Lets a 3.5 t van or a small tractor in.,SPS-001,inspection,functional
+SPS-010,The side wall shall have a personnel door of at least 990 x 2095 mm.,Means of escape and daily access without opening the shutter.,SPS-001,inspection,functional

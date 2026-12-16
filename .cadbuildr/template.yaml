@@ -6,7 +6,7 @@
 models:
   shed: { title: Shed, file: views/shed.py, description: "Finished, with side B open over the first bay" }
   frames: { title: Structure, file: views/frames.py, description: "Side B and its roof slope open over all four bays" }
-  portal-frame: { title: One portal frame, file: views/portal_frame.py, description: "HEA 300 columns, IPE 400 rafters, base plates" }
+  portal_frame: { title: One portal frame, file: views/portal_frame.py, description: "HEA 300 columns, IPE 400 rafters, base plates" }
 
 tables:
   bom:

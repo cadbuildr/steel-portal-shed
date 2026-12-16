@@ -1,0 +1,20 @@
+# Scroll tour of the steel portal shed on the Hub and cadbuildr.io. Beats name parts, never coordinates.
+version: 1
+entry: shed
+title: Steel portal-frame shed
+beats:
+  - orbit: { turns: 0.5, from: iso }
+    title: A portal-frame shed
+    caption: Five steel portal frames, purlins and rails, clad in sheet.
+  - focus: { parts: [col_*, rafter_*, haunches_plates*], from: front, zoom: 1.2 }
+    title: The portal frames
+    caption: Columns and rafters joined at bolted haunches.
+  - focus: { parts: [base_*, hd_bolts_*, slab_and_pads], from: iso, zoom: 1.6 }
+    title: Bases
+    caption: Base plates held down by bolts cast into the slab and pads.
+  - focus: { parts: [purlin_*, rail_*, roof_brace*, wall_brace*, flybrace_*], from: iso-back, zoom: 1.1 }
+    title: Purlins, rails and bracing
+  - focus: { parts: [roller_shutter_*, door_*, leaf, pdoor_jamb*], from: front, zoom: 1.4 }
+    title: Doors
+    caption: A roller shutter and a personnel door.
+  - explode: { from: iso, distance: 1 }

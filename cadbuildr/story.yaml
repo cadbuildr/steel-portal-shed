@@ -14,7 +14,9 @@ beats:
     caption: Base plates held down by bolts cast into the slab and pads.
   - focus: { parts: [purlin_*, rail_*, roof_brace*, wall_brace*, flybrace_*], from: iso-back, zoom: 1.1 }
     title: Purlins, rails and bracing
+    caption: "Purlins carry the roof sheet and side rails carry the walls; cross-bracing in the end bays keeps the frames square."
   - focus: { parts: [roller_shutter_*, door_*, leaf, pdoor_jamb*], from: front, zoom: 1.4 }
     title: Doors
     caption: A roller shutter and a personnel door.
   - explode: { from: iso, distance: 1 }
+    caption: "Every member is its own part: frames, purlins, rails, bracing, cladding, doors and slab."

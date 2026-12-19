@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "project": "cadbuildr/steel-portal-shed",
+  "commit": "7c0d6eb62d99610ae8f85845e245fd350c68f711",
+  "builtAt": "2026-12-19T08:40:33Z",
+  "foundation": "0.4.2",
+  "renderer": "d41db9e1cc78",
+  "default": "shed",
+  "entries": [
+    {
+      "id": "shed",
+      "title": "Shed",
+      "source": "views/shed.py",
+      "params": {},
+      "kernel": "ironstream",
+      "kernelVersion": "0.1.0",
+      "meshCacheKey": "v2:cbb2f175e04acb9965cc3a9c5558507bd30fce476c11d66e91469a273bd958b9",
+      "parts": 150,
+      "triangles": 129920,
+      "artifacts": {
+        "mesh": {
+          "url": "shed/mesh.json",
+          "format": "kernel-json",
+          "bytes": 6104987,
+          "sha256": "cf2e1e6b17e7065cbbf3afdb4afb99f5e88d360c07bc3514e07597dd6945bbf8"
+        },
+        "glb": {
+          "url": "shed/model.glb",
+          "bytes": 3479332,
+          "sha256": "ed8ec2702a5758f8ec8814f2de215d96b2ff5a2c26c5b5a79f7354f9b22ef8cb"
+        },
+        "dag": {
+          "url": "shed/dag.json",
+          "bytes": 4349425,
+          "sha256": "717302d97dfe96df35a244026e5ffa26a3c6a4c7c816f69dc52e9d227eaf7b61"
+        },
+        "thumbnail": {
+          "url": "shed/thumbnail.png",
+          "width": 800,
+          "height": 600,
+          "bytes": 102301,
+          "sha256": "07e1d5c9fc16ace9b7e874988d0720127801ed7b24b5e89c01fdf886556dce4c"
+        }
+      }
+    },
+    {
+      "id": "frames",
+      "title": "Frames",
+      "source": "views/frames.py",
+      "params": {},
+      "kernel": "ironstream",
+      "kernelVersion": "0.1.0",
+      "meshCacheKey": "v2:a100cb118e06fe216d7e64052d43c6be9b84ffbfba1000c05f7342c243815e76",
+      "parts": 147,
+      "triangles": 122384,
+      "artifacts": {
+        "mesh": {
+          "url": "frames/mesh.json",
+          "format": "kernel-json",
+          "bytes": 5558380,
+          "sha256": "71de4acc569538f5e8a17839733d58f370439981bebef44b517ae4450e7729ab"
+        },
+        "glb": {
+          "url": "frames/model.glb",
+          "bytes": 3146344,
+          "sha256": "5185abcf62d4ddb6891cb1615c443b9419b26cfff15d2244deeb7addab097080"
+        },
+        "dag": {
+          "url": "frames/dag.json",
+          "bytes": 3692421,
+          "sha256": "2d788f00bdb568973923bf14f1390b47ccf5664eb5b83e9dc43f87bf8b243750"
+        },
+        "thumbnail": {
+          "url": "frames/thumbnail.png",
+          "width": 800,
+          "height": 600,
+          "bytes": 103870,
+          "sha256": "e05a54f6e9ad55a711b3028bc8f99bbc4ed80cd308e434a9e5f20a3cc97378d8"
+        }
+      }
+    },
+    {
+      "id": "portal_frame",
+      "title": "Portal frame",
+      "source": "views/portal_frame.py",
+      "params": {},
+      "kernel": "ironstream",
+      "kernelVersion": "0.1.0",
+      "meshCacheKey": "v2:16ca75b0dfea0f9d77998d0c1850e4a143672be35181279c77dd2256d27caffe",
+      "parts": 6,
+      "triangles": 3320,
+      "artifacts": {
+        "mesh": {
+          "url": "portal_frame/mesh.json",
+          "format": "kernel-json",
+          "bytes": 136125,
+          "sha256": "4d0740fb06d3c0e380fae6cac35e53e557c9968d2e868b9f813f5573aafb0f7a"
+        },
+        "glb": {
+          "url": "portal_frame/model.glb",
+          "bytes": 82588,
+          "sha256": "96232112282fcf0b57578342e1cf387a5d63636dddf2d1b5d0dc33a4da474a9b"
+        },
+        "dag": {
+          "url": "portal_frame/dag.json",
+          "bytes": 90679,
+          "sha256": "40dcf08fcdc5c1e7c7e06f9bcec00a66938ce020a3ed4984b73fe983af83abb3"
+        },
+        "thumbnail": {
+          "url": "portal_frame/thumbnail.png",
+          "width": 800,
+          "height": 600,
+          "bytes": 21620,
+          "sha256": "7c48ca0ed116bafaaa335a4c3c76b7dfbc33067260468b0b0f48044c629af4c2"
+        }
+      }
+    }
+  ]
+}

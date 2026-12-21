@@ -2,6 +2,7 @@
 version: 1
 entry: shed
 title: Steel portal-frame shed
+formats: [hero, square]
 beats:
   - orbit: { turns: 0.5, from: iso }
     title: A portal-frame shed

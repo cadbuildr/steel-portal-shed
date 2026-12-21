@@ -1,0 +1,11 @@
+id,name,structure,section,material,governing_case,utilisation,calculation
+EL-001,Portal column (10x; 6200 mm),Primary portal frames (lines 1–5),HEA 300,S355 (EN 10365),LC-G,screened (shed.report()),SteelPortalShed.report() and shed.check() (span/eaves = 3.0 <= 5.0; SPS-005/007)
+EL-002,Portal rafter (10x; 8903.7 mm),Primary portal frames (lines 1–5),IPE 400,S355 (EN 10365),LC-S,screened (shed.report()),SteelPortalShed.report() and shed.check() (18 m span; 6 deg pitch; SPS-002/003)
+EL-003,Eaves haunches and bolted end plates (5 frames),Eaves and apex connections,10% span haunch + M24 8.8,S355 / Grade 8.8,LC-S,screened (shed.report()),steel_shed/structure.py (place_frame_connections)
+EL-004,Column base plates and holding-down bolts (10x),Column bases,390 x 390 x 20 mm + M20 HD,S355,LC-W-LAT,screened (shed.report()),steel_shed/structure.py (AnchorBolts; 50 mm edge distance)
+EL-005,Roof purlins (13x; 24000 mm),Secondary roof steel,RHS 150x100x6,S355 (EN 10219),LC-CHK-PURLIN,PASS (<= 1800 mm),shed.check() (SPS-006 purlin spacing)
+EL-006,Side and gable rails (21x),Secondary wall steel,RHS 120x60x5,S355 (EN 10219),LC-W-LAT,PASS (6 m bay),shed.check() (SPS-004 frame spacing)
+EL-007,Roller shutter framing posts and lintel (3x),South gable opening (4.0 x 4.5 m),RHS 200x100x8,S355 (EN 10219),LC-W-LON,PASS (SPS-009),steel_shed/envelope.py (place_roller_shutter)
+EL-008,Roof and wall X-bracing (24x; bays 1 and 4),End-bay longitudinal stability,SHS 60x60x4,S355 (EN 10219),LC-W-LON,PASS (SPS-008),steel_shed/structure.py (place_roof_bracing / place_wall_bracing)
+EL-009,Rafter flybraces (12x; interior frames 2–4),Rafter bottom-flange restraint,L50x50,S355,LC-S,PASS,steel_shed/structure.py (place_flybraces)
+EL-010,Ground slab and 10 column pad footings,Foundation,200 mm slab + 10 pads,Concrete,LC-G,site-specific,steel_shed/structure.py (SlabAndPads; 600 mm slab margin)

@@ -1,0 +1,8 @@
+id,name,category,value,unit,factor,combination
+LC-G,Permanent self-weight (steel frames + purlins + rails + Falk 1000/32 TR cladding),permanent,model-derived,kN/m2,1.35,ULS gravity (EN 1990)
+LC-S,Roof snow / imposed gravity load (typical frame screening via shed.report()),variable,site-specific (shed.report()),kN/m2,1.50,ULS gravity (EN 1990)
+LC-W-LAT,Lateral wind on side walls and roof (portal frame sway via shed.report()),wind,site-specific (shed.report()),kN/m2,1.50,ULS wind (EN 1990)
+LC-W-LON,Longitudinal wind on south and north gables (resisted by end-bay X-bracing; SPS-008),wind,site-specific (shed.report()),kN/m2,1.50,ULS longitudinal wind
+LC-SLS,Serviceability eaves lateral deflection and apex vertical deflection (via shed.report()),serviceability,site-specific (shed.report()),mm,1.00,SLS characteristic
+LC-CHK-PROP,"Portal proportion screening (18 m span, 6 m eaves, 6° pitch, 6 m bay; SPS-002..005, SPS-007)",screening,3.0,span/eaves,1.00,SteelConstruction.info (shed.check())
+LC-CHK-PURLIN,Purlin spacing screening for Falk 1000/32 TR roof sheeting (SPS-006),screening,<= 1800,mm,1.00,Metsec / SCI span table (shed.check())

@@ -32,6 +32,8 @@
   .models figcaption a { margin-right: 10px; }
   @media (max-width: 520px) { .frames, .models { grid-template-columns: minmax(0, 1fr); } }
   footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--soft); font-size: 0.9rem; }
+  video.story-clip { width: 100%; height: auto; display: block; border: 1px solid var(--line); border-radius: 10px; }
+  video.story-clip[hidden] { display: none; }
 </style>
 </head>
 <body>
@@ -41,6 +43,8 @@
 
   <figure>
     <img src="images/iso.png" alt="The shed from above at an angle: dark trapezoidal cladding with rooflights, a roller shutter in the gable, and one bay left open to show the frames, purlins and bracing.">
+    <!-- The Hub's story clip (cadbuildr/story.yaml, rendered at every push); the picture stays until it plays. -->
+    <video class="story-clip" hidden muted loop playsinline preload="none" width="1280" height="720" aria-label="Steel portal-frame shed story" data-src="https://hub.cadbuildr.com/api/v1/projects/clip/cadbuildr/steel-portal-shed?k=hero&amp;f=loop"></video>
     <figcaption>The finished shed in CADbuildr Prototype.</figcaption>
   </figure>
 
@@ -106,6 +110,21 @@
     } catch (err) {
       box.innerHTML = "<p>The built models are not available on this copy of the page.</p>";
     }
+  })();
+</script>
+<script>
+  // Story clip (cadbuildr/sdk-react's CadbuildrStoryClip, without React): play the
+  // Hub's clip in place of the picture; keep the picture under reduced motion or with no clip.
+  (() => {
+    const video = document.querySelector("video.story-clip");
+    if (!video || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const img = video.previousElementSibling;
+    video.addEventListener("loadeddata", () => { video.hidden = false; if (img) img.style.display = "none";
+      const caption = video.parentElement.querySelector("figcaption");
+      if (caption) caption.textContent = "The project story, rendered by the CADbuildr Hub from cadbuildr/story.yaml at every push.";
+      video.play().catch(() => {}); }, { once: true });
+    video.src = video.dataset.src;
+    video.load();
   })();
 </script>
 </body>
